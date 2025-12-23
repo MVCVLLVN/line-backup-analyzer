@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+dist/
+build/
+
+# Virtualenv
+.venv/
+venv/
+ENV/
+
+# IDE
+.idea/
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Streamlit cache
+.streamlit/
+
+# Data / dumps (твои дампы не надо в git)
+dumps/
+*.db
+*.sqlite
+*.sqlite3
+
+# ML artifacts / indices (если у тебя сохраняется FAISS/embeddings)
+artifacts/
+models/
+data/
